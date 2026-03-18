@@ -1,50 +1,58 @@
- # Hi, I'm Bharadwaj 👋
-Full-stack developer focused on Node.js, Express, and React
+# Bharadwaj Naidu Dasari
 
-- Building full-stack applications with Node.js and React
-- Focused on backend systems, REST APIs, and performance
-- Exploring real-time features and scalable architecture
+Full-stack developer building backend-focused web applications using Node.js, Express, and React.
 
-##  Featured Projects
+---
 
-### Kagami – Self Discipline Platform
-- Full-stack app to track behavior and consistency
-- Built with Node.js, Express, React, MongoDB
-- Includes authentication and analytics dashboard  
-🔗 https://kagami-sigma.vercel.app/
+## What I Work On
+- Designing RESTful APIs and backend systems
+- Building full-stack applications with React and Next.js
+- Improving performance, debugging issues, and refining user flows
+- Exploring real-time features and scalable architectures
 
-### Bias Aware – Cognitive Bias Tool
-- AI-powered platform for bias analysis
-- Backend with FastAPI, frontend with React  
-🔗 https://bias-aware.vercel.app/
+---
 
-##  Tech Stack
+## Projects
 
-**Backend:** Node.js, Express  
+### Kagami – Self Discipline Evaluation Platform  
+A full-stack system for tracking user behavior and measuring consistency over time.
+
+- Built with Node.js, Express, React, MongoDB  
+- Designed REST APIs and structured data models for activity tracking  
+- Implemented authentication (Google OAuth) and session handling  
+- Focused on performance, usability, and iterative improvements  
+
+Live: https://kagami-sigma.vercel.app/
+
+---
+
+### Bias Aware – Cognitive Bias Analysis Tool  
+An AI-driven platform to help users understand cognitive biases through interactive scenarios.
+
+- Backend services built with FastAPI for AI processing  
+- Frontend developed with React  
+- Automated workflows for delivering insights and results  
+
+Live: https://bias-aware.vercel.app/
+
+---
+
+## Tech Stack
+
+**Backend:** Node.js, Express, FastAPI  
 **Frontend:** React, Next.js  
 **Database:** MongoDB, PostgreSQL  
-**Tools:** Git, GitHub, Vercel
+**Tools:** Git, GitHub, Vercel, Render  
 
-##  GitHub Stats
+---
+
+## GitHub
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=bharadwaj-dasari&show_icons=true)
 
-##  Contact
+---
 
-- LinkedIn: https://linkedin.com/in/bharadwajdasari1
-- Email: bharadwaj4002@gmail.com
+## Contact
 
-<!--
-**bharadwaj-dasari/bharadwaj-dasari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+LinkedIn: https://linkedin.com/in/bharadwajdasari1  
+Email: bharadwaj4002@gmail.com
