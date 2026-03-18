@@ -27,7 +27,7 @@ Full-stack developer focused on Node.js, Express, and React
 
 ## 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+![Stats](https://github-readme-stats.vercel.app/api?username=bharadwaj-dasari&show_icons=true)
 
 ## 📫 Contact
 
