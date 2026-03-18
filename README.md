@@ -5,7 +5,7 @@ Full-stack developer focused on Node.js, Express, and React
 - Focused on backend systems, REST APIs, and performance
 - Exploring real-time features and scalable architecture
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 ### Kagami – Self Discipline Platform
 - Full-stack app to track behavior and consistency
@@ -18,18 +18,18 @@ Full-stack developer focused on Node.js, Express, and React
 - Backend with FastAPI, frontend with React  
 🔗 https://bias-aware.vercel.app/
 
-## 🛠 Tech Stack
+##  Tech Stack
 
 **Backend:** Node.js, Express  
 **Frontend:** React, Next.js  
 **Database:** MongoDB, PostgreSQL  
 **Tools:** Git, GitHub, Vercel
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 ![Stats](https://github-readme-stats.vercel.app/api?username=bharadwaj-dasari&show_icons=true)
 
-## 📫 Contact
+##  Contact
 
 - LinkedIn: https://linkedin.com/in/bharadwajdasari1
 - Email: bharadwaj4002@gmail.com
