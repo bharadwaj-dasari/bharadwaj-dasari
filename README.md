@@ -3,13 +3,11 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=bharadwaj-dasari&label=Profile%20views&color=0e75b6&style=flat" alt="bharadwaj-dasari" /> </p>
 
-- I’m currently working on [Kagami – Self Discipline Evaluation Platform](https://kagami-sigma.vercel.app/)
+- I’m currently working on [Bias Aware](https://bias-aware.vercel.app/)
 
-- I’m currently learning **Backend optimization, system design fundamentals, and real-time systems (WebSockets)**
+- I’m currently learning **Machine Learning, AI, NLP , System Design.**
 
-- I’m looking to collaborate on **Full-stack or backend-heavy projects (Node.js / React)**
-
-- I’m looking for help with **Improving system design and scaling backend architectures**
+- I’m looking to collaborate on **AI and NLP related fields**
 
 - All of my projects are available at [https://profile-flax-zeta.vercel.app/](https://profile-flax-zeta.vercel.app/)
 
